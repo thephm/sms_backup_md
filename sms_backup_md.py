@@ -24,7 +24,7 @@ from os.path import exists
 import logging
 
 import sys
-sys.path.insert(1, '../hal/')
+sys.path.insert(1, '../hal_py/')
 import person
 sys.path.insert(1, '../message_md/')
 import message_md

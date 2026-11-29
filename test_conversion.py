@@ -12,7 +12,7 @@ from unittest.mock import patch
 from xml.etree.ElementTree import fromstring
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / "hal"))
+sys.path.insert(0, str(ROOT.parent / "hal_py"))
 sys.path.insert(0, str(ROOT.parent / "message_md"))
 
 import config
